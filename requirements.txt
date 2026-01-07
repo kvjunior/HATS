@@ -1,0 +1,52 @@
+# HATS: Hierarchical Accountable Threshold Signatures
+# Python Dependencies for CCS 2026 Artifact
+# 
+# Install: pip install -r requirements.txt
+
+# =============================================================================
+# CORE DEPENDENCIES
+# =============================================================================
+
+# Elliptic curve cryptography (secp256k1)
+fastecdsa>=2.3.0
+
+# Numerical computation (Birkhoff matrix operations)
+numpy>=1.21.0
+
+# Statistical analysis for benchmarks
+scipy>=1.7.0
+
+# =============================================================================
+# OPTIONAL: DEVELOPMENT & TESTING
+# =============================================================================
+
+# Testing framework
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Type checking
+mypy>=1.0.0
+
+# Code formatting
+black>=23.0.0
+isort>=5.12.0
+
+# =============================================================================
+# OPTIONAL: BENCHMARKING & VISUALIZATION
+# =============================================================================
+
+# Progress bars for long benchmarks
+tqdm>=4.65.0
+
+# Tabular output
+tabulate>=0.9.0
+
+# =============================================================================
+# VERSION PINNING (for exact reproducibility)
+# =============================================================================
+# Uncomment for deterministic builds:
+# fastecdsa==2.3.2
+# numpy==1.24.3
+# scipy==1.11.4
+# pytest==7.4.3
+# pytest-cov==4.1.0
